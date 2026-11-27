@@ -2,6 +2,6 @@
 members = [
     "guessing_game",
     "Hello_World",
-    "hello_cargo", "variables", "Temperature_conversion", "Fibonacci", "structures",
+    "hello_cargo", "variables", "Temperature_conversion", "Fibonacci", "structures", "enums",
 ]
 resolver = "3"
